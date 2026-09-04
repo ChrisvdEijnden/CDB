@@ -1,0 +1,4 @@
+#ifndef CDB_STRING_HPP
+#define CDB_STRING_HPP
+
+#endif //CDB_STRING_HPP

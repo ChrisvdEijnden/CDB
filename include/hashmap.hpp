@@ -1,0 +1,4 @@
+#ifndef CDB_HASHMAP_HPP
+#define CDB_HASHMAP_HPP
+
+#endif //CDB_HASHMAP_HPP

@@ -23,8 +23,10 @@ private:
     }
 
 public:
+    // default constructor
     Vector(): data(nullptr), _size(0), _capacity(0) {}
 
+    // Copy constructor
     Vector(const Vector &v)
     {
         _size = v._size;
@@ -36,6 +38,7 @@ public:
         }
     }
 
+    // move constructor
     Vector(Vector&& v) noexcept
     {
         _size = v._size;
@@ -45,6 +48,26 @@ public:
         v.data = nullptr;
         v._size = 0;
         v._capacity = 0;
+    }
+
+    // destructor
+    ~Vector()
+    {
+        delete[] data;
+    }
+
+    bool empty() const
+    {
+        return _size == 0;
+    }
+
+    size_t size() const
+    {
+        return _size;
+    }
+    size_t capacity() const
+    {
+        return _capacity;
     }
 
     Vector& operator=(const Vector& v)          // take b = a
@@ -92,9 +115,21 @@ public:
         return *this;
     }
 
-    ~Vector()
+    T& operator[](size_t index)
     {
-        delete[] data;
+        if (index >= _size)
+        {
+            throw std::out_of_range("index out of range");
+        }
+        return data[index];
+    }
+    const T& operator[](size_t index) const
+    {
+        if (index >= _size)
+        {
+            throw std::out_of_range("index out of range");
+        }
+        return data[index];
     }
 
     void push_back(const T& value)
@@ -106,46 +141,12 @@ public:
         }
         data[_size++] = value;
     }
-
     void pop_back()
     {
         if (_size > 0)
         {
             --_size;
         }
-    }
-
-    size_t size() const
-    {
-        return _size;
-    }
-
-    size_t capacity() const
-    {
-        return _capacity;
-    }
-
-    bool empty() const
-    {
-        return _size == 0;
-    }
-
-    T& operator[](size_t index)
-    {
-        if (index >= _size)
-        {
-            throw std::out_of_range("index out of range");
-        }
-        return data[index];
-    }
-
-    const T& operator[](size_t index) const
-    {
-        if (index >= _size)
-        {
-            throw std::out_of_range("index out of range");
-        }
-        return data[index];
     }
 
     int find(const T& value) const
@@ -160,7 +161,7 @@ public:
         throw std::out_of_range("index out of range");
     }
 
-    const T& at(const size_t index) const
+    T& at(const size_t index)
     {
         if (index >= _size)
         {
@@ -168,7 +169,7 @@ public:
         }
         return data[index];
     }
-    T& at(const size_t index)
+    const T& at(const size_t index) const
     {
         if (index >= _size)
         {
@@ -185,14 +186,6 @@ public:
         }
     }
 
-    const T& front() const
-    {
-        if (_size == 0)
-        {
-            throw std::length_error("Vector contains no elements");
-        }
-        return data[0];
-    }
     T& front()
     {
         if (_size == 0)
@@ -201,8 +194,16 @@ public:
         }
         return data[0];
     }
+    const T& front() const
+    {
+        if (_size == 0)
+        {
+            throw std::length_error("Vector contains no elements");
+        }
+        return data[0];
+    }
 
-    const T& back() const
+    T& back()
     {
         if (_size == 0)
         {
@@ -210,8 +211,7 @@ public:
         }
         return data[_size-1];
     }
-
-    T& back()
+    const T& back() const
     {
         if (_size == 0)
         {
@@ -247,7 +247,6 @@ public:
         }
         _size++;
     }
-
     void erase(const size_t index)
     {
         if (index >= _size)

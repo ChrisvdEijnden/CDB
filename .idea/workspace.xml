@@ -26,6 +26,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/hashmap.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/hashmap.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/include/string.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/string.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/include/vector.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/vector.hpp" afterDir="false" />
     </list>
@@ -55,6 +57,9 @@
     <commands />
     <urls />
   </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectApplicationVersion">
     <option name="ide" value="CLion" />
     <option name="majorVersion" value="2026" />
@@ -74,6 +79,7 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;C/C++ File.hashmap_tests.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.vector_tests.cpp.executor&quot;: &quot;Run&quot;,
     &quot;CMake Application.CDB.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
@@ -93,6 +99,7 @@
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/chrisvandeneijnden/Documents/Projects/CDB&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -104,7 +111,13 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager">
+  <component name="RunManager" selected="C/C++ File.hashmap_tests.cpp">
+    <configuration name="hashmap_tests.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CDB" TARGET_NAME="hashmap_tests.cpp" CONFIG_NAME="hashmap_tests.cpp">
+      <option name="sourceFile" value="tests/hashmap_tests.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="vector_tests.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CDB" TARGET_NAME="vector_tests.cpp" CONFIG_NAME="vector_tests.cpp">
       <option name="sourceFile" value="tests/vector_tests.cpp" />
       <method v="2">
@@ -113,6 +126,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="C/C++ File.hashmap_tests.cpp" />
         <item itemvalue="C/C++ File.vector_tests.cpp" />
       </list>
     </recent_temporary>
@@ -132,7 +146,11 @@
       <workItem from="1788791746556" duration="4572000" />
       <workItem from="1790192723454" duration="26000" />
       <workItem from="1793174573689" duration="817000" />
-      <workItem from="1793176294703" duration="2476000" />
+      <workItem from="1793176294703" duration="7793000" />
+      <workItem from="1794389660867" duration="296000" />
+      <workItem from="1795450553586" duration="9158000" />
+      <workItem from="1795591942931" duration="1317000" />
+      <workItem from="1796063973249" duration="9867000" />
     </task>
     <servers />
   </component>

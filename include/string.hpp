@@ -4,7 +4,6 @@
 #include <iostream>
 #include <cstring>
 #include <stdexcept>
-#include <utility>
 
 class String
 {
@@ -40,7 +39,7 @@ public:
     {
         _size = s._size;
         _capacity = s._capacity;
-        data = new T[_capacity];
+        data = new char[_capacity];
         for (size_t i = 0; i < _size; i++)
         {
             data[i] = s.data[i];
@@ -65,7 +64,7 @@ public:
         delete[] data;
     }
 
-    bool empty()
+    bool empty() const
     {
         return _size == 0;
     }

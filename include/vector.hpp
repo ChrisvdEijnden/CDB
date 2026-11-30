@@ -56,20 +56,7 @@ public:
         delete[] data;
     }
 
-    bool empty() const
-    {
-        return _size == 0;
-    }
-
-    size_t size() const
-    {
-        return _size;
-    }
-    size_t capacity() const
-    {
-        return _capacity;
-    }
-
+    // move assignment
     Vector& operator=(const Vector& v)          // take b = a
     {
         if (this == &v)
@@ -97,6 +84,7 @@ public:
         return *this;
     }
 
+    // copy assignment
     Vector& operator=(Vector&& v) noexcept
     {
         if (this == &v)
@@ -115,6 +103,20 @@ public:
         return *this;
     }
 
+    bool empty() const
+    {
+        return _size == 0;
+    }
+
+    size_t size() const
+    {
+        return _size;
+    }
+    size_t capacity() const
+    {
+        return _capacity;
+    }
+    
     T& operator[](size_t index)
     {
         if (index >= _size)

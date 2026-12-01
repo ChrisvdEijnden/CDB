@@ -153,6 +153,24 @@ public:
         return _buckets[key]->value;
     }
 
+    V& front()
+    {
+        return _buckets[0]->value;
+    }
+    const V& front() const
+    {
+        return _buckets[0]->value;
+    }
+
+    V& back()
+    {
+        return _buckets[_size-1]->value;
+    }
+    const V& back() const
+    {
+        return _buckets[_size-1]->value;
+    }
+
     void insert(const K& key, const V& value)
     {
         if (_size == _capacity)

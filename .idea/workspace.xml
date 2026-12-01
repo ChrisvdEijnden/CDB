@@ -26,10 +26,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/include/hashmap.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/hashmap.hpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/include/string.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/string.hpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/include/vector.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/vector.hpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -150,7 +148,7 @@
       <workItem from="1794389660867" duration="296000" />
       <workItem from="1795450553586" duration="9158000" />
       <workItem from="1795591942931" duration="1317000" />
-      <workItem from="1796063973249" duration="9867000" />
+      <workItem from="1796063973249" duration="11186000" />
     </task>
     <servers />
   </component>

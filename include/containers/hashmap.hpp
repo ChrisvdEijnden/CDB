@@ -2,7 +2,6 @@
 #define CDB_HASHMAP_HPP
 
 #include <iostream>
-#include <cstring>
 #include <stdexcept>
 
 template <typename K, typename V>

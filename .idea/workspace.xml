@@ -26,8 +26,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/include/storage/page.hpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/include/storage/page_manager.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/hashmap.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/hashmap.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/string.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/string.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/vector.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/vector.hpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +59,65 @@
     <commands />
     <urls />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000076071331" />
+      <entry key="MS500" value="1.023853654070097" />
+      <entry key="S2" value="1.4847781156145725" />
+      <entry key="S5" value="2.0732357716000864" />
+      <entry key="S10" value="2.4502681710725223" />
+      <entry key="S30" value="2.859589977984032" />
+      <entry key="S60" value="3.4952903542663316" />
+      <entry key="M2" value="5.696494083048676" />
+      <entry key="M5" value="12.360578924345797" />
+      <entry key="M10" value="18.65868313876667" />
+      <entry key="M15" value="21.905848759138337" />
+      <entry key="M30" value="28.4314242651748" />
+      <entry key="H1" value="50.17550744868686" />
+      <entry key="H2" value="96.31505786421548" />
+      <entry key="H4" value="147.77470973701992" />
+      <entry key="D1" value="219.92387587748368" />
+      <entry key="W1" value="236.1609044290673" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.3429881987203705E-112" />
+      <entry key="S5" value="1.7833183506484292E-45" />
+      <entry key="S10" value="4.222935413487197E-23" />
+      <entry key="S30" value="3.4823424724723596E-8" />
+      <entry key="S60" value="1.8661035535233187E-4" />
+      <entry key="M2" value="0.013660540082746786" />
+      <entry key="M5" value="0.1795507187548371" />
+      <entry key="M10" value="0.42373615419260113" />
+      <entry key="M15" value="0.5643903614219946" />
+      <entry key="M30" value="0.7817348932631177" />
+      <entry key="H1" value="1.2159588369331722" />
+      <entry key="H2" value="2.11235152777259" />
+      <entry key="H4" value="3.138421853658155" />
+      <entry key="D1" value="4.607357662711386" />
+      <entry key="W1" value="4.941468344032537" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1122620004854947E-7" />
+      <entry key="MS500" value="0.04079315792992106" />
+      <entry key="S2" value="0.6234523004779752" />
+      <entry key="S5" value="1.4783318112861554" />
+      <entry key="S10" value="2.0784683783202813" />
+      <entry key="S30" value="2.7125517982753946" />
+      <entry key="S60" value="3.4132406310897996" />
+      <entry key="M2" value="5.656439865413628" />
+      <entry key="M5" value="12.505519448204229" />
+      <entry key="M10" value="19.059970121268396" />
+      <entry key="M15" value="22.453655811184657" />
+      <entry key="M30" value="29.203072764185325" />
+      <entry key="H1" value="51.38304978881523" />
+      <entry key="H2" value="98.41967025634824" />
+      <entry key="H4" value="150.90732666877872" />
+      <entry key="D1" value="224.52981958599682" />
+      <entry key="W1" value="241.10215652174807" />
+    </decayedShown>
+  </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
@@ -75,40 +138,50 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;C/C++ File.hashmap_tests.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.vector_tests.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;CMake Application.CDB.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.west.config.association.type.startup.service&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/chrisvandeneijnden/Documents/Projects/CDB&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "C/C++ File.hashmap_tests.cpp.executor": "Run",
+    "C/C++ File.vector_tests.cpp.executor": "Run",
+    "CMake Application.CDB.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/chrisvandeneijnden/Documents/Projects/CDB",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "org.rust.first.attach.projects": "true",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/include/containers" />
+    </key>
+  </component>
   <component name="RunManager" selected="C/C++ File.hashmap_tests.cpp">
     <configuration name="hashmap_tests.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CDB" TARGET_NAME="hashmap_tests.cpp" CONFIG_NAME="hashmap_tests.cpp">
       <option name="sourceFile" value="tests/hashmap_tests.cpp" />
@@ -129,6 +202,17 @@
       </list>
     </recent_temporary>
   </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.hashmap_tests.cpp&quot;
+      },
+      &quot;second&quot;: &quot;11d4ce2c-c94b-4932-9471-5a4f4d5d3754&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 13
+}</component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="" />
@@ -149,6 +233,7 @@
       <workItem from="1795450553586" duration="9158000" />
       <workItem from="1795591942931" duration="1317000" />
       <workItem from="1796063973249" duration="11186000" />
+      <workItem from="1796155953119" duration="4812000" />
     </task>
     <servers />
   </component>

@@ -5,7 +5,7 @@
   </component>
   <component name="BackendCodeEditorMiscSettings">
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
-    <option name="/Default/Housekeeping/RefactoringsMru/RenameRefactoring/DoQuickRename/@EntryValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/RefactoringsMru/RenameRefactoring/DoSearchForTextInStrings/@EntryValue" value="true" type="bool" />
   </component>
   <component name="CMakePresetLoader">{
   &quot;useNewFormat&quot;: true
@@ -26,12 +26,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/include/storage/page.hpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/include/storage/page_manager.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/include/hashmap.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/hashmap.hpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/include/string.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/string.hpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/include/vector.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/vector.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/storage/page.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/storage/page.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/storage/page_manager.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/storage/page_manager.hpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,61 +59,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000076071331" />
-      <entry key="MS500" value="1.023853654070097" />
-      <entry key="S2" value="1.4847781156145725" />
-      <entry key="S5" value="2.0732357716000864" />
-      <entry key="S10" value="2.4502681710725223" />
-      <entry key="S30" value="2.859589977984032" />
-      <entry key="S60" value="3.4952903542663316" />
-      <entry key="M2" value="5.696494083048676" />
-      <entry key="M5" value="12.360578924345797" />
-      <entry key="M10" value="18.65868313876667" />
-      <entry key="M15" value="21.905848759138337" />
-      <entry key="M30" value="28.4314242651748" />
-      <entry key="H1" value="50.17550744868686" />
-      <entry key="H2" value="96.31505786421548" />
-      <entry key="H4" value="147.77470973701992" />
-      <entry key="D1" value="219.92387587748368" />
-      <entry key="W1" value="236.1609044290673" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000453248007184" />
+      <entry key="S2" value="1.099760904584572" />
+      <entry key="S5" value="1.6655781305879696" />
+      <entry key="S10" value="2.376334956441972" />
+      <entry key="S30" value="3.3008167991081767" />
+      <entry key="S60" value="3.6578025240364376" />
+      <entry key="M2" value="4.197076914017266" />
+      <entry key="M5" value="6.827248085513893" />
+      <entry key="M10" value="15.547558210476732" />
+      <entry key="M15" value="26.141964367733724" />
+      <entry key="M30" value="58.95783203342239" />
+      <entry key="H1" value="118.57138253950605" />
+      <entry key="H2" value="206.35475755256482" />
+      <entry key="H4" value="306.2261134975185" />
+      <entry key="D1" value="467.5448812867973" />
+      <entry key="W1" value="507.8060451134265" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.3429881987203705E-112" />
-      <entry key="S5" value="1.7833183506484292E-45" />
-      <entry key="S10" value="4.222935413487197E-23" />
-      <entry key="S30" value="3.4823424724723596E-8" />
-      <entry key="S60" value="1.8661035535233187E-4" />
-      <entry key="M2" value="0.013660540082746786" />
-      <entry key="M5" value="0.1795507187548371" />
-      <entry key="M10" value="0.42373615419260113" />
-      <entry key="M15" value="0.5643903614219946" />
-      <entry key="M30" value="0.7817348932631177" />
-      <entry key="H1" value="1.2159588369331722" />
-      <entry key="H2" value="2.11235152777259" />
-      <entry key="H4" value="3.138421853658155" />
-      <entry key="D1" value="4.607357662711386" />
-      <entry key="W1" value="4.941468344032537" />
+      <entry key="S2" value="1.176701847597997E-273" />
+      <entry key="S5" value="1.2345731110781065E-109" />
+      <entry key="S10" value="6.025023796860238E-55" />
+      <entry key="S30" value="1.7528196881692683E-18" />
+      <entry key="S60" value="2.298612253762037E-9" />
+      <entry key="M2" value="8.540895274878925E-5" />
+      <entry key="M5" value="0.05082084353735859" />
+      <entry key="M10" value="0.45006616859895476" />
+      <entry key="M15" value="0.9624772572424526" />
+      <entry key="M30" value="2.25465711370023" />
+      <entry key="H1" value="3.9087389567003212" />
+      <entry key="H2" value="5.8349319427038315" />
+      <entry key="H4" value="7.853097974427357" />
+      <entry key="D1" value="11.056937821263611" />
+      <entry key="W1" value="11.856942551738694" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1122620004854947E-7" />
-      <entry key="MS500" value="0.04079315792992106" />
-      <entry key="S2" value="0.6234523004779752" />
-      <entry key="S5" value="1.4783318112861554" />
-      <entry key="S10" value="2.0784683783202813" />
-      <entry key="S30" value="2.7125517982753946" />
-      <entry key="S60" value="3.4132406310897996" />
-      <entry key="M2" value="5.656439865413628" />
-      <entry key="M5" value="12.505519448204229" />
-      <entry key="M10" value="19.059970121268396" />
-      <entry key="M15" value="22.453655811184657" />
-      <entry key="M30" value="29.203072764185325" />
-      <entry key="H1" value="51.38304978881523" />
-      <entry key="H2" value="98.41967025634824" />
-      <entry key="H4" value="150.90732666877872" />
-      <entry key="D1" value="224.52981958599682" />
-      <entry key="W1" value="241.10215652174807" />
+      <entry key="MS100" value="1.4037450632205678E-10" />
+      <entry key="MS500" value="0.01070193713982788" />
+      <entry key="S2" value="0.3537341260820635" />
+      <entry key="S5" value="1.1059348561564848" />
+      <entry key="S10" value="1.9774443163827347" />
+      <entry key="S30" value="3.122457941237364" />
+      <entry key="S60" value="3.5610176270041856" />
+      <entry key="M2" value="4.1459089233474" />
+      <entry key="M5" value="6.85293963008234" />
+      <entry key="M10" value="15.976523826602296" />
+      <entry key="M15" value="27.08302847158598" />
+      <entry key="M30" value="61.19028135318571" />
+      <entry key="H1" value="122.45924250036681" />
+      <entry key="H2" value="212.17248654629554" />
+      <entry key="H4" value="314.06686561325745" />
+      <entry key="D1" value="478.59876651232224" />
+      <entry key="W1" value="519.6625163010187" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -141,6 +139,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "C/C++ File.hashmap_tests.cpp.executor": "Run",
+    "C/C++ File.page.tests.cpp.executor": "Run",
+    "C/C++ File.page_tests.cpp.executor": "Run",
     "C/C++ File.vector_tests.cpp.executor": "Run",
     "CMake Application.CDB.executor": "Run",
     "CidrDebugProfileConversion": "true",
@@ -182,9 +182,15 @@
       <recent name="$PROJECT_DIR$/include/containers" />
     </key>
   </component>
-  <component name="RunManager" selected="C/C++ File.hashmap_tests.cpp">
+  <component name="RunManager" selected="C/C++ File.page_tests.cpp">
     <configuration name="hashmap_tests.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CDB" TARGET_NAME="hashmap_tests.cpp" CONFIG_NAME="hashmap_tests.cpp">
       <option name="sourceFile" value="tests/hashmap_tests.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="page_tests.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CDB" TARGET_NAME="page_tests.cpp" CONFIG_NAME="page_tests.cpp">
+      <option name="sourceFile" value="tests/page_tests.cpp" />
       <method v="2">
         <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
       </method>
@@ -197,22 +203,29 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="C/C++ File.page_tests.cpp" />
         <item itemvalue="C/C++ File.hashmap_tests.cpp" />
         <item itemvalue="C/C++ File.vector_tests.cpp" />
       </list>
     </recent_temporary>
   </component>
-  <component name="SelectedDebugProfileService">{
-  &quot;profileIdByStamp&quot;: [
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.hashmap_tests.cpp&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ File.hashmap_tests.cpp"
       },
-      &quot;second&quot;: &quot;11d4ce2c-c94b-4932-9471-5a4f4d5d3754&quot;
+      "second": "11d4ce2c-c94b-4932-9471-5a4f4d5d3754"
+    },
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ File.page_tests.cpp"
+      },
+      "second": "11d4ce2c-c94b-4932-9471-5a4f4d5d3754"
     }
   ],
-  &quot;modificationCount&quot;: 13
-}</component>
+  "modificationCount": 18
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="" />

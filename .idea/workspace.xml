@@ -5,6 +5,7 @@
   </component>
   <component name="BackendCodeEditorMiscSettings">
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/OptionsDialog/SelectedPageId/@EntryValue" value="CppGeneralOptions" type="string" />
     <option name="/Default/Housekeeping/RefactoringsMru/RenameRefactoring/DoSearchForTextInStrings/@EntryValue" value="true" type="bool" />
   </component>
   <component name="CMakePresetLoader">{
@@ -26,8 +27,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Makefile.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/Makefile.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Makefile2" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/Makefile2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Progress/1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Progress/2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Progress/count.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/TargetDirectories.txt" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/TargetDirectories.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/compiler_depend.make" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/compiler_depend.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/flags.make" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/flags.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/progress.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/progress.marks" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/progress.marks" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/build/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/containers/vector.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/vector.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/include/storage/page.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/storage/page.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/include/storage/page_manager.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/storage/page_manager.hpp" afterDir="false" />
     </list>
@@ -59,61 +72,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000453248007184" />
-      <entry key="S2" value="1.099760904584572" />
-      <entry key="S5" value="1.6655781305879696" />
-      <entry key="S10" value="2.376334956441972" />
-      <entry key="S30" value="3.3008167991081767" />
-      <entry key="S60" value="3.6578025240364376" />
-      <entry key="M2" value="4.197076914017266" />
-      <entry key="M5" value="6.827248085513893" />
-      <entry key="M10" value="15.547558210476732" />
-      <entry key="M15" value="26.141964367733724" />
-      <entry key="M30" value="58.95783203342239" />
-      <entry key="H1" value="118.57138253950605" />
-      <entry key="H2" value="206.35475755256482" />
-      <entry key="H4" value="306.2261134975185" />
-      <entry key="D1" value="467.5448812867973" />
-      <entry key="W1" value="507.8060451134265" />
+      <entry key="MS100" value="1.000001311818903" />
+      <entry key="MS500" value="1.0666154274159956" />
+      <entry key="S2" value="1.5277676269634997" />
+      <entry key="S5" value="2.2382555576796603" />
+      <entry key="S10" value="3.394067631254743" />
+      <entry key="S30" value="5.963603720021836" />
+      <entry key="S60" value="8.837157741775226" />
+      <entry key="M2" value="16.143836886688455" />
+      <entry key="M5" value="35.625011746306434" />
+      <entry key="M10" value="54.02464232101732" />
+      <entry key="M15" value="63.79427069193386" />
+      <entry key="M30" value="78.00015568512535" />
+      <entry key="H1" value="100.33056050765468" />
+      <entry key="H2" value="165.37036960771113" />
+      <entry key="H4" value="287.3094607320159" />
+      <entry key="D1" value="575.1720235796005" />
+      <entry key="W1" value="662.7312711131884" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.176701847597997E-273" />
-      <entry key="S5" value="1.2345731110781065E-109" />
-      <entry key="S10" value="6.025023796860238E-55" />
-      <entry key="S30" value="1.7528196881692683E-18" />
-      <entry key="S60" value="2.298612253762037E-9" />
-      <entry key="M2" value="8.540895274878925E-5" />
-      <entry key="M5" value="0.05082084353735859" />
-      <entry key="M10" value="0.45006616859895476" />
-      <entry key="M15" value="0.9624772572424526" />
-      <entry key="M30" value="2.25465711370023" />
-      <entry key="H1" value="3.9087389567003212" />
-      <entry key="H2" value="5.8349319427038315" />
-      <entry key="H4" value="7.853097974427357" />
-      <entry key="D1" value="11.056937821263611" />
-      <entry key="W1" value="11.856942551738694" />
+      <entry key="MS500" value="3.4444639210542163E-163" />
+      <entry key="S2" value="2.422592732346773E-41" />
+      <entry key="S5" value="5.671685802756691E-17" />
+      <entry key="S10" value="7.531059555897202E-9" />
+      <entry key="S30" value="0.001960903206431404" />
+      <entry key="S60" value="0.04515145607876058" />
+      <entry key="M2" value="0.24004475108282705" />
+      <entry key="M5" value="0.7808772890353821" />
+      <entry key="M10" value="1.234592458705547" />
+      <entry key="M15" value="1.4787611271947134" />
+      <entry key="M30" value="1.9464906391371228" />
+      <entry key="H1" value="2.766625303958076" />
+      <entry key="H2" value="4.575482897879857" />
+      <entry key="H4" value="7.473231174422153" />
+      <entry key="D1" value="13.785822046988097" />
+      <entry key="W1" value="15.654266695920157" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4037450632205678E-10" />
-      <entry key="MS500" value="0.01070193713982788" />
-      <entry key="S2" value="0.3537341260820635" />
-      <entry key="S5" value="1.1059348561564848" />
-      <entry key="S10" value="1.9774443163827347" />
-      <entry key="S30" value="3.122457941237364" />
-      <entry key="S60" value="3.5610176270041856" />
-      <entry key="M2" value="4.1459089233474" />
-      <entry key="M5" value="6.85293963008234" />
-      <entry key="M10" value="15.976523826602296" />
-      <entry key="M15" value="27.08302847158598" />
-      <entry key="M30" value="61.19028135318571" />
-      <entry key="H1" value="122.45924250036681" />
-      <entry key="H2" value="212.17248654629554" />
-      <entry key="H4" value="314.06686561325745" />
-      <entry key="D1" value="478.59876651232224" />
-      <entry key="W1" value="519.6625163010187" />
+      <entry key="MS100" value="3.911474011668074E-4" />
+      <entry key="MS500" value="0.2082781350929915" />
+      <entry key="S2" value="0.7860854845290497" />
+      <entry key="S5" value="1.6476848734532843" />
+      <entry key="S10" value="2.920195686991917" />
+      <entry key="S30" value="5.6870019430887595" />
+      <entry key="S60" value="8.69237465857074" />
+      <entry key="M2" value="16.231218557040183" />
+      <entry key="M5" value="36.28001395538498" />
+      <entry key="M10" value="55.164492533461505" />
+      <entry key="M15" value="65.19546343970659" />
+      <entry key="M30" value="79.89054035894634" />
+      <entry key="H1" value="103.05721442078917" />
+      <entry key="H2" value="169.91756873279186" />
+      <entry key="H4" value="294.7629711107627" />
+      <entry key="D1" value="588.952626300673" />
+      <entry key="W1" value="678.3847113294142" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -172,7 +185,7 @@
     "nodejs_package_manager_path": "npm",
     "org.rust.first.attach.projects": "true",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "settings.editor.selected.configurable": "CppGeneralOptionsId",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -258,5 +271,16 @@
     <isAutomaticFoundErrors value="true" />
     <isAutomaticReloadCMake value="true" />
     <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

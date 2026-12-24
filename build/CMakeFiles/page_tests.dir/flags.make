@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/Users/chrisvandeneijnden/Documents/Projects/CDB/include
 
-CXX_FLAGS = -std=c++20
+CXX_FLAGS = -std=gnu++20
 

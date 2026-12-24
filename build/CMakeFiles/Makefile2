@@ -63,10 +63,12 @@ CMAKE_BINARY_DIR = /Users/chrisvandeneijnden/Documents/Projects/CDB/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
+all: CMakeFiles/CDB.dir/all
 all: CMakeFiles/page_tests.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
+codegen: CMakeFiles/CDB.dir/codegen
 codegen: CMakeFiles/page_tests.dir/codegen
 .PHONY : codegen
 
@@ -75,8 +77,41 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
+clean: CMakeFiles/CDB.dir/clean
 clean: CMakeFiles/page_tests.dir/clean
 .PHONY : clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/CDB.dir
+
+# All Build rule for target.
+CMakeFiles/CDB.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles --progress-num=1,2 "Built target CDB"
+.PHONY : CMakeFiles/CDB.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/CDB.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/CDB.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles 0
+.PHONY : CMakeFiles/CDB.dir/rule
+
+# Convenience name for target.
+CDB: CMakeFiles/CDB.dir/rule
+.PHONY : CDB
+
+# codegen rule for target.
+CMakeFiles/CDB.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles --progress-num=1,2 "Finished codegen for target CDB"
+.PHONY : CMakeFiles/CDB.dir/codegen
+
+# clean rule for target.
+CMakeFiles/CDB.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/clean
+.PHONY : CMakeFiles/CDB.dir/clean
 
 #=============================================================================
 # Target rules for target CMakeFiles/page_tests.dir
@@ -85,7 +120,7 @@ clean: CMakeFiles/page_tests.dir/clean
 CMakeFiles/page_tests.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/page_tests.dir/build.make CMakeFiles/page_tests.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/page_tests.dir/build.make CMakeFiles/page_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles --progress-num=1,2 "Built target page_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles --progress-num=3,4 "Built target page_tests"
 .PHONY : CMakeFiles/page_tests.dir/all
 
 # Build rule for subdir invocation for target.
@@ -102,7 +137,7 @@ page_tests: CMakeFiles/page_tests.dir/rule
 # codegen rule for target.
 CMakeFiles/page_tests.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/page_tests.dir/build.make CMakeFiles/page_tests.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles --progress-num=1,2 "Finished codegen for target page_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/chrisvandeneijnden/Documents/Projects/CDB/build/CMakeFiles --progress-num=3,4 "Finished codegen for target page_tests"
 .PHONY : CMakeFiles/page_tests.dir/codegen
 
 # clean rule for target.

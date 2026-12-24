@@ -117,6 +117,19 @@ depend:
 .PHONY : depend
 
 #=============================================================================
+# Target rules for targets named CDB
+
+# Build rule for target.
+CDB: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CDB
+.PHONY : CDB
+
+# fast build rule for target.
+CDB/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/build
+.PHONY : CDB/fast
+
+#=============================================================================
 # Target rules for targets named page_tests
 
 # Build rule for target.
@@ -128,6 +141,30 @@ page_tests: cmake_check_build_system
 page_tests/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/page_tests.dir/build.make CMakeFiles/page_tests.dir/build
 .PHONY : page_tests/fast
+
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
+
+# target to build an object file
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
+
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CDB.dir/build.make CMakeFiles/CDB.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
 
 tests/page_tests.o: tests/page_tests.cpp.o
 .PHONY : tests/page_tests.o
@@ -161,7 +198,11 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... CDB"
 	@echo "... page_tests"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 	@echo "... tests/page_tests.o"
 	@echo "... tests/page_tests.i"
 	@echo "... tests/page_tests.s"

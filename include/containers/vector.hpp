@@ -256,7 +256,7 @@ public:
             throw std::out_of_range("index out of range");
         }
 
-        for (size_t i = index; i < _size; i++)
+        for (size_t i = index; i + 1 < _size; i++)
         {
             data[i] = data[i+1];                // move all cells to the left
         }

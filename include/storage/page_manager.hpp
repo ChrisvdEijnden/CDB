@@ -4,6 +4,7 @@
 #include <cstddef>
 #include <array>
 #include "page.hpp"
+#include <fstream>
 #include "../containers/vector.hpp"
 
 class PageManager
@@ -37,7 +38,7 @@ public:
         }
 
         PageID id = pages.size();
-        pages.push_back(Page(id, {}));
+        pages.push_back(Page(id));
         return id;
     }
 

@@ -27,20 +27,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f5bbc2c-17e2-4fde-8993-1251b2c075c9" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/include/storage/disk_manager.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Makefile.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/Makefile.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Makefile2" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/Makefile2" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Progress/1" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Progress/2" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/Progress/count.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/TargetDirectories.txt" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/TargetDirectories.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/compiler_depend.make" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/compiler_depend.make" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/flags.make" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/flags.make" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/page_tests.dir/progress.make" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/progress.marks" beforeDir="false" afterPath="$PROJECT_DIR$/build/CMakeFiles/progress.marks" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/build/Makefile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/include/containers/vector.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/containers/vector.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/page_tests" beforeDir="false" afterPath="$PROJECT_DIR$/build/page_tests" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/include/storage/page.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/storage/page.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/include/storage/page_manager.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/include/storage/page_manager.hpp" afterDir="false" />
     </list>
@@ -63,6 +52,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+  </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="fE4NkZRs" />
   </component>
@@ -72,61 +64,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000001311818903" />
-      <entry key="MS500" value="1.0666154274159956" />
-      <entry key="S2" value="1.5277676269634997" />
-      <entry key="S5" value="2.2382555576796603" />
-      <entry key="S10" value="3.394067631254743" />
-      <entry key="S30" value="5.963603720021836" />
-      <entry key="S60" value="8.837157741775226" />
-      <entry key="M2" value="16.143836886688455" />
-      <entry key="M5" value="35.625011746306434" />
-      <entry key="M10" value="54.02464232101732" />
-      <entry key="M15" value="63.79427069193386" />
-      <entry key="M30" value="78.00015568512535" />
-      <entry key="H1" value="100.33056050765468" />
-      <entry key="H2" value="165.37036960771113" />
-      <entry key="H4" value="287.3094607320159" />
-      <entry key="D1" value="575.1720235796005" />
-      <entry key="W1" value="662.7312711131884" />
+      <entry key="MS100" value="1.6630781510449628" />
+      <entry key="MS500" value="2.8100117392466917" />
+      <entry key="S2" value="5.639548203690089" />
+      <entry key="S5" value="10.711861975851726" />
+      <entry key="S10" value="15.309422029157739" />
+      <entry key="S30" value="20.527198686090358" />
+      <entry key="S60" value="22.410280419580264" />
+      <entry key="M2" value="23.641718134511304" />
+      <entry key="M5" value="29.504805877855553" />
+      <entry key="M10" value="55.17240317230677" />
+      <entry key="M15" value="86.5893165573693" />
+      <entry key="M30" value="170.05634347489593" />
+      <entry key="H1" value="288.17659584491133" />
+      <entry key="H2" value="434.8177671586654" />
+      <entry key="H4" value="575.3842172915874" />
+      <entry key="D1" value="836.5172791911988" />
+      <entry key="W1" value="1352.9213485455784" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.4444639210542163E-163" />
-      <entry key="S2" value="2.422592732346773E-41" />
-      <entry key="S5" value="5.671685802756691E-17" />
-      <entry key="S10" value="7.531059555897202E-9" />
-      <entry key="S30" value="0.001960903206431404" />
-      <entry key="S60" value="0.04515145607876058" />
-      <entry key="M2" value="0.24004475108282705" />
-      <entry key="M5" value="0.7808772890353821" />
-      <entry key="M10" value="1.234592458705547" />
-      <entry key="M15" value="1.4787611271947134" />
-      <entry key="M30" value="1.9464906391371228" />
-      <entry key="H1" value="2.766625303958076" />
-      <entry key="H2" value="4.575482897879857" />
-      <entry key="H4" value="7.473231174422153" />
-      <entry key="D1" value="13.785822046988097" />
-      <entry key="W1" value="15.654266695920157" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="9.117149309260511E-156" />
+      <entry key="S10" value="3.0194617582046733E-78" />
+      <entry key="S30" value="1.4453721357919624E-26" />
+      <entry key="S60" value="1.2067081077399172E-13" />
+      <entry key="M2" value="3.764548387113193E-7" />
+      <entry key="M5" value="0.004094186004608859" />
+      <entry key="M10" value="0.11294620693603703" />
+      <entry key="M15" value="0.38575846765780253" />
+      <entry key="M30" value="1.5937503786172742" />
+      <entry key="H1" value="3.6617067511616233" />
+      <entry key="H2" value="5.849828496162594" />
+      <entry key="H4" value="7.561763424418382" />
+      <entry key="D1" value="11.371661383599" />
+      <entry key="W1" value="23.531065369317847" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.911474011668074E-4" />
-      <entry key="MS500" value="0.2082781350929915" />
-      <entry key="S2" value="0.7860854845290497" />
-      <entry key="S5" value="1.6476848734532843" />
-      <entry key="S10" value="2.920195686991917" />
-      <entry key="S30" value="5.6870019430887595" />
-      <entry key="S60" value="8.69237465857074" />
-      <entry key="M2" value="16.231218557040183" />
-      <entry key="M5" value="36.28001395538498" />
-      <entry key="M10" value="55.164492533461505" />
-      <entry key="M15" value="65.19546343970659" />
-      <entry key="M30" value="79.89054035894634" />
-      <entry key="H1" value="103.05721442078917" />
-      <entry key="H2" value="169.91756873279186" />
-      <entry key="H4" value="294.7629711107627" />
-      <entry key="D1" value="588.952626300673" />
-      <entry key="W1" value="678.3847113294142" />
+      <entry key="MS100" value="1.6175994258846909" />
+      <entry key="MS500" value="2.793981671372589" />
+      <entry key="S2" value="5.631450076235862" />
+      <entry key="S5" value="10.705949205604751" />
+      <entry key="S10" value="15.30527497095569" />
+      <entry key="S30" value="20.52531161140904" />
+      <entry key="S60" value="22.409181080771834" />
+      <entry key="M2" value="23.64067606683595" />
+      <entry key="M5" value="29.50270934941992" />
+      <entry key="M10" value="55.271632848438436" />
+      <entry key="M15" value="86.95684426877854" />
+      <entry key="M30" value="171.6258377584806" />
+      <entry key="H1" value="291.8135749500673" />
+      <entry key="H2" value="440.6476512092986" />
+      <entry key="H4" value="582.9325996233048" />
+      <entry key="D1" value="847.8853901450143" />
+      <entry key="W1" value="1376.4513416185157" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -151,6 +143,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "C/C++ File.disk_manager_tests.cpp.executor": "Run",
     "C/C++ File.hashmap_tests.cpp.executor": "Run",
     "C/C++ File.page.tests.cpp.executor": "Run",
     "C/C++ File.page_tests.cpp.executor": "Run",
@@ -192,10 +185,18 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/tests/storage_tests" />
+      <recent name="$PROJECT_DIR$/tests/containers_tests" />
       <recent name="$PROJECT_DIR$/include/containers" />
     </key>
   </component>
-  <component name="RunManager" selected="C/C++ File.page_tests.cpp">
+  <component name="RunManager" selected="C/C++ File.disk_manager_tests.cpp">
+    <configuration name="disk_manager_tests.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CDB" TARGET_NAME="disk_manager_tests.cpp" CONFIG_NAME="disk_manager_tests.cpp">
+      <option name="sourceFile" value="tests/storage_tests/disk_manager_tests.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="hashmap_tests.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CDB" TARGET_NAME="hashmap_tests.cpp" CONFIG_NAME="hashmap_tests.cpp">
       <option name="sourceFile" value="tests/hashmap_tests.cpp" />
       <method v="2">
@@ -216,6 +217,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="C/C++ File.disk_manager_tests.cpp" />
         <item itemvalue="C/C++ File.page_tests.cpp" />
         <item itemvalue="C/C++ File.hashmap_tests.cpp" />
         <item itemvalue="C/C++ File.vector_tests.cpp" />
@@ -224,6 +226,12 @@
   </component>
   <component name="SelectedDebugProfileService"><![CDATA[{
   "profileIdByStamp": [
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ File.disk_manager_tests.cpp"
+      },
+      "second": "11d4ce2c-c94b-4932-9471-5a4f4d5d3754"
+    },
     {
       "first": {
         "##RUN_CONFIGURATION##": "C/C++ File.hashmap_tests.cpp"
@@ -237,7 +245,7 @@
       "second": "11d4ce2c-c94b-4932-9471-5a4f4d5d3754"
     }
   ],
-  "modificationCount": 18
+  "modificationCount": 19
 }]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">

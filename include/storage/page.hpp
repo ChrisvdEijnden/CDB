@@ -16,8 +16,7 @@ private:
     std::array<std::byte, PAGE_SIZE> _data;
 public:
     Page() : _id(), _data{} {} // constructor
-    Page(PageID id, const std::array<std::byte, PAGE_SIZE>& data) : _id(id), _data(data) {}
-
+    explicit Page(PageID id) : _id(id), _data{} {}
     PageID get_id() const // return PageID
     {
         return _id;

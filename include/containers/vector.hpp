@@ -151,9 +151,9 @@ public:
         }
     }
 
-    int find(const T& value) const
+    size_t find(const T& value) const
     {
-        for (int i = 0; i < _size; i++)
+        for (size_t i = 0; i < _size; i++)
         {
             if (data[i] == value)
             {

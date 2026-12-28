@@ -10,7 +10,6 @@
 #include <stdexcept>
 
 #include "page.hpp"
-#include "page_manager.hpp"
 
 class DiskManager
 {
@@ -19,13 +18,17 @@ private:
     {
         return std::filesystem::exists(file_path);
     }
-    std::filesystem::path _file_path;
-    std::fstream _file;
+    std::filesystem::path _file_path;   // path to file
+    std::fstream _file;                 // actual file
 
 public:
     explicit DiskManager(const std::filesystem::path& file_path)
-        : _file_path(file_path) {}
-    ~DiskManager() = default;           // destructor
+        : _file_path(file_path) {} // constructor
+    ~DiskManager()
+    {
+        close_file();
+    }                                               // destructor
+
 
 
     void create_file()
@@ -39,6 +42,7 @@ public:
 
         std::ofstream file(_file_path, std::ios::binary);
 
+        // check if file is created
         if (!file.is_open())
         {
             throw std::runtime_error("Could not create file " + _file_path.string());
@@ -67,6 +71,7 @@ public:
     }
     void close_file()
     {
+        // check if file is already closed
         if (!_file.is_open())
             return;
 
@@ -75,8 +80,9 @@ public:
 
     void write_page(PageID id, const Page& page)    // write a page at disk offset
     {
+        // check if file is open
         if (!_file.is_open())
-            throw std::runtime_error("file not open " + _file_path.string());
+            throw std::runtime_error("file not open: " + _file_path.string());
 
         // move write (put) pointer to disk offset
         const std::streamoff offset = id * PAGE_SIZE;
@@ -93,6 +99,7 @@ public:
     }
     Page read_page(PageID id)                      // read a page at disk offset
     {
+        // check if file is open
         if (!_file.is_open())
             throw std::runtime_error("file not open: " + _file_path.string());
 

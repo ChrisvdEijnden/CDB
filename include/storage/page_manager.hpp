@@ -6,27 +6,40 @@
 #include "page.hpp"
 #include <fstream>
 #include "../containers/vector.hpp"
+#include "disk_manager.hpp"
 
 class PageManager
 {
 private:
-    Vector<Page> pages;
-    Vector<PageID> free_pages;
+    Vector<Page> pages;             // all pages stored in memory
+    Vector<PageID> mod_pages;       // modified pages that need to be flushed
+    // Vector<PageID> in_mem_pages;    // pages that are loaded from disk
+    Vector<PageID> free_pages;      // pages that can be reallocated
+    
+    DiskManager& _disk_manager;
 
-    bool is_free(PageID id) const
+    bool contains_id(const Vector<PageID>& vector,PageID id) const
     {
-        for (size_t i = 0; i < free_pages.size(); i++)
-        {
-            if (free_pages[i] == id)
-            {
-                return true;
-            }
-        }
+        for (size_t i = 0; i < vector.size(); i++)
+            if (vector[i] == id) return true;
         return false;
+    }
+    bool contains_page(const Vector<Page>& vector, PageID id) const
+    {
+        for (size_t i = 0; i < vector.size(); i++)
+            if (vector[i].get_id() == id) return true;
+        return false;
+    }
+    size_t find_page(PageID id)
+    {
+        for (size_t i = 0; i < pages.size(); i++)
+            if (pages[i].get_id() == id) return i;
+        throw std::out_of_range("Page not found");
     }
 
 public:
-    PageManager() = default;
+    PageManager(DiskManager& disk_manager)
+        : _disk_manager(disk_manager) {}
 
     PageID allocate_page()
     {
@@ -58,16 +71,49 @@ public:
         return pages.at(id);
     }
 
-    void write_page(PageID id, const std::array<std::byte, PAGE_SIZE>& data)
+
+
+    void write_page(PageID id, const std::array<std::byte, PAGE_SIZE>& data) // modifies in-mem page
     {
         pages.at(id).write(data);
+        if (!contains_id(mod_pages, id))
+            mod_pages.push_back(id);
+    }
+    void flush_page(PageID id) // persists in-mem page to disk
+    {
+        if (!contains_id(mod_pages, id))
+            throw std::out_of_range("Page not found");
+
+        _disk_manager.write_page(id, pages.at(id));
+        mod_pages.erase(mod_pages.find(id));
+    }
+    void flush_all_pages() // persists all in-mem pages to disk
+    {
+        while (!mod_pages.empty())
+        {
+            flush_page(mod_pages.back()); // also clears PageID from mod_pages
+        }
+    }
+
+    Page& read_page(PageID id)
+    {
+        // check if page already exists
+        if (!contains_page(pages, id))
+            pages.push_back(Page(id));
+
+        size_t index = find_page(id);
+        if (!contains_id(mod_pages, id)) // don't overwrite dirty files
+            pages[index] = _disk_manager.read_page(id);
+        return pages[index];
     }
 
     void free_page(PageID id)
     {
-        if (is_free(id))
+        // check if page is already free
+        if (contains_id(free_pages, id))
             return;
-        pages.at(id).clear();
+        if (contains_id(mod_pages, id))
+            flush_page(id);
         free_pages.push_back(id);
     }
 };

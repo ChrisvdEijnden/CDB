@@ -98,22 +98,12 @@ public:
     Page& read_page(PageID id)
     {
         // check if page already loaded
-        if (!contains_page(pages, id))
-            pages.push_back(Page(id)); // load page if not yet loaded
+        if (contains_page(pages, id))
+            return pages[find_page(id)]; // load page if not yet loaded
 
-        size_t index = find_page(id);
-        if (!contains_id(mod_pages, id)) // don't overwrite dirty files
-        {
-            try
-            {
-                pages[index] = _disk_manager.read_page(id);
-                return pages[index];
-            }
-            catch (const std::exception& e) // if read_page(id) throws an exception
-            {
-                std::cerr << e.what() << std::endl;
-            }
-        }
+        Page loaded = _disk_manager.read_page(id);
+        pages.push_back(loaded);
+        return pages.back();
     }
 
     void free_page(PageID id)

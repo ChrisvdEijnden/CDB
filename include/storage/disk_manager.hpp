@@ -78,19 +78,20 @@ public:
         _file.close();
     }
 
-    void write_page(PageID id, const Page& page)    // write a page at disk offset
+    void write_page(PageID id, const Page& page)        // write a page at disk offset
     {
         // check if file is open
         if (!_file.is_open())
             throw std::runtime_error("file not open: " + _file_path.string());
 
-        // move write (put) pointer to disk offset
-        const std::streamoff offset = id * PAGE_SIZE;
-        _file.seekp(offset, std::ios::beg);
+        _file.clear(); // reset error flag
+        const std::streamoff offset =
+            static_cast<std::streamoff>(id) * static_cast<std::streamoff>(PAGE_SIZE);
+        _file.seekp(offset, std::ios::beg);         // move write (put) pointer to disk offset
 
         // check if seekp failed
         if (!_file)
-            throw std::runtime_error("failed to seek to db page");
+            throw std::runtime_error("failed to seekp to db page");
 
         _file.write(reinterpret_cast<const char*>(page.data()), PAGE_SIZE);
         // check if writing failed
@@ -104,9 +105,10 @@ public:
             throw std::runtime_error("file not open: " + _file_path.string());
 
         Page page(id);
-        // move read (get) pointer to disk offset
+
+        _file.clear();  // reset error flag
         const std::streamoff offset = id * PAGE_SIZE;
-        _file.seekg(offset, std::ios::beg);
+        _file.seekg(offset, std::ios::beg);     // move read (get) pointer to disk offset
 
         // check if seekg failed
         if (!_file)
